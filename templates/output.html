@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Crop recommendation app</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    </head>
+    <body>
+        <h2>Predicted soil and Crop </h2>
+
+        <div class="container">
+            {% if result %}
+            <hr>
+            <h3>Final Recommendation</h3>
+            <img src="{{ url_for('static', filename='uploads/' + image_name) }}",width="300" height="300">
+            <p><b>Soil Type:</b> {{ result.soil_type }}</p>
+            <p><b>Recommended Crop:</b> {{ result.final_recommended_crop }}</p>
+            <p><b>Reason:</b> {{ result.reason }}</p>
+
+            {% if result.ml_top_predictions %}
+            <h4>Top ML Predictions</h4>
+            <ul>
+                {% for item in result.ml_top_predictions %}
+                <li>{{ item.crop }} — {{ item.probability | round(2) }}</li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+            {% endif %}
+
+            <div class="btn-row">
+                <a href="{{ url_for('home') }}" class="btn">Predict Again</a>
+            </div>
+
+        </div>
+
+
+    </body>
+</html>

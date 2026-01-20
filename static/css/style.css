@@ -1,0 +1,125 @@
+h2{
+    text-align:center;
+    font-size: 40px;
+    background-attachment: fixed;
+    background-color: coral;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f7f9;
+    background-image: url("/static/uploads/bg2.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 40%;
+    align-content: center;
+    margin: 40px auto;
+    background: rgba(229, 238, 241, 0.4);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+form div {
+    margin-bottom: 12px;
+}
+
+form p {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
+label {
+    font-weight: bold;
+}
+input{
+    width: 80%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+div button{
+    align-items: center;
+    justify-items: center;
+    width: 80%;
+    padding: 5px;
+}
+
+button {
+    background: #27ae60;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #219150;
+}
+
+.result-img {
+    display: block;
+    margin: 15px auto;
+    max-width: 300px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background: #ecf0f1;
+    margin: 5px 0;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.form-row label {
+    width: 30%;
+    font-weight: bold;
+}
+
+.form-row input {
+    width: 65%;
+    padding: 8px;
+}
+
+.btn-row {
+    text-align: center;
+}
+
+.btn-row button {
+    width: 80%;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #27ae60;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #219150;
+}

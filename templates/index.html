@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crop recommendation app</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <h2>Crop and Soil Prediction</h2>
+
+    <div class="container">
+        <form action="{{ url_for('predict') }}" method="POST" enctype="multipart/form-data">
+
+            <p>Input Details Of Soil Condition</p>
+
+            <div class="form-row">
+                <label for="N">N Value:</label>
+                <input type="number" id="N" name="N_Value" required>
+            </div>
+
+            <div class="form-row">
+                <label for="P">P Value:</label>
+                <input type="number" id="P" name="Potassium" required>
+            </div>
+
+            <div class="form-row">
+                <label for="K">K Value:</label>
+                <input type="number" id="K" name="potash" required>
+            </div>
+
+            <div class="form-row">
+                <label for="temperature">Temperature:</label>
+                <input type="number" id="temperature" name="temperature" required>
+            </div>
+
+            <div class="form-row">
+                <label for="humidity">Humidity:</label>
+                <input type="number" id="humidity" name="humidity" required>
+            </div>
+
+            <div class="form-row">
+                <label for="ph">pH Value:</label>
+                <input type="number" id="ph" name="ph" step="0.1" required>
+            </div>
+
+            <div class="form-row">
+                <label for="rainfall">Rainfall:</label>
+                <input type="number" id="rainfall" name="rainfall" required>
+            </div>
+
+            <div class="form-row">
+                <label for="image">Soil Image:</label>
+                <input type="file" id="image" name="image" accept="image/*" required>
+            </div>
+
+            <div class="btn-row">
+                <button type="submit">Predict</button>
+            </div>
+
+        </form>
+    </div>
+</body>
+</html>
+

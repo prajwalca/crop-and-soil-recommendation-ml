@@ -1,0 +1,31 @@
+venv/
+__pycache__/
+*.pyc
+static/uploads/
+data/
+.env
+.DS_Store
+
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Uploaded images
+static/uploads/
+
+# Large datasets (keep only samples)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts (OPTIONAL: comment if needed)
+# models/*.pkl
+
